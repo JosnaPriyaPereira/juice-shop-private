@@ -8,16 +8,23 @@
     <h1>{{"LABEL_COMMENT" | translate}}</h1>
   </header>
   <mat-divider></mat-divider>
-  <div class="container">
-      <div class="user-line">
-        <span>{{"LABEL_USER" | translate}}:</span>
-        <p>#{{id}}</p>
-      </div>
+  <section class="container">
+    <section class="user-line">
+      <span>{{"LABEL_USER" | translate}}:</span>
+      <p>#{{id}}</p>
+    </section>
 
+<<<<<<< HEAD
+    <p style="margin-top: 10px !important;">
+      <cite [innerHTML]="feedback"></cite>
+    </p>
+  </section>
+=======
       <div class="feedback-content">
         <cite [innerHTML]="feedback"></cite>
       </div>
   </div>
+>>>>>>> upstream/develop
   <mat-dialog-actions align="end" class="dialogAction">
     <button mat-button class="auto-focus-absorb">
       <!-- 'absorbs' the auto-focus behavior -->
